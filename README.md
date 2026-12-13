@@ -4,9 +4,7 @@
 
 **A seamless live-wallpaper loop of a penthouse on a rainy night.**
 
-![Blender](https://img.shields.io/badge/Blender-Eevee-E87D0D?logo=blender&logoColor=white)
-![Python](https://img.shields.io/badge/Python-bpy-3776AB?logo=python&logoColor=white)
-![Loop](https://img.shields.io/badge/loop-10%20s%20%C2%B7%2024%20fps%20%C2%B7%201080p-444444)
+Blender · Python · Eevee · seamless 10-second loop
 
 I designed this space from the ground up: the architecture, the layout, the colours and the mood. Every object is placed and angled by hand, with warm, low light inside set against the cold city outside. Built in Blender with Python and rendered in Eevee as a 10-second loop that plays forever without a seam.
 
