@@ -6,7 +6,7 @@
 
 Blender · Python · Eevee
 
-I designed this space from the ground up: the architecture, the layout, the colours and the mood. Every object is placed and angled by hand, with warm, low light inside set against the cold city outside. Built in Blender with Python and rendered in Eevee as a 10-second loop that plays forever without a seam.
+I designed this space from the ground up: the architecture, the layout, the colours and the mood. Almost every object is placed and angled by hand, with warm, low light inside set against the cold city outside. The props and the lighting setup were built as Python scripts with Claude Code, under my direction. Rendered in Blender's Eevee as a 10-second loop that plays forever without a seam.
 
 <table>
   <tr>
